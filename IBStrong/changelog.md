@@ -9,4 +9,4 @@
 - You can change setting in webui
 - Pixel will auto generate 
 - Whats App: +96566014467
--
+- sha256:feecbb72f3b4344ff643c9c86c19588f7e9d801fa7631f12d4676d01df66ee51
